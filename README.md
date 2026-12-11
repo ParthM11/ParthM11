@@ -1,7 +1,8 @@
 <!-- ══════════════════════════════════════════════════════════════════ -->
 <!--  P4RTH://OS v2 — the profile is a terminal window                    -->
-<!--  FILES: commit this README.md + profile-banner.svg together          -->
-<!--  EDIT: search "EDIT" for your LinkedIn headline / experience bits    -->
+<!--  FILES: commit this README.md + the 4 SVGs together:                 -->
+<!--    profile-banner.svg · profile-spec.svg · processes.svg ·           -->
+<!--    changelog.svg                                                     -->
 <!-- ══════════════════════════════════════════════════════════════════ -->
 
 <p align="center">
@@ -12,34 +13,17 @@
   <a href="https://github.com/ParthM11"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=16&duration=2600&pause=900&color=9B7EDE&center=true&vCenter=true&width=620&lines=%3E+whoami+→+parth+maisuriya;%3E+role+→+founder+%40+synthron+ai;%3E+mission+→+turn+chaos+into+systems;%3E+status+→+shipping+things+that+people+use"/></a>
 </p>
 
-```console
-parth@github:~$ cat /etc/profile.yaml
-
-user:        Parth Maisuriya (He/Him)
-title:       Founder & Tech Strategist — Synthron AI Technologies
-mission:     making AI & automation accessible for businesses of all sizes
-kernel:      full-stack + mobile + cloud + AI/ML + design
-edu:         B.Tech Computer Engineering — Bhagwan Mahavir, Surat
-spawned_in:  Surat, Gujarat, India
-uptime:      building & shipping since 2020 · founder since Nov 2020
-origin:      sold bicycles → now ships AI platforms (long story, good arc)
-```
+<p align="center">
+  <img src="profile-spec.svg" width="850"/>
+</p>
 
 ---
 
 ## `~/running_processes` — things I've shipped
 
-```console
-PID   PROCESS              STATE      NOTES
-──────────────────────────────────────────────────────────────────────────────
-001   salesgo-crm          ● LIVE     leads → quotes → GST invoices → stock → reports
-002   fitpilot             ● LIVE     gym/dojo ops · geofenced payroll · member app
-003   studioflow           ● LIVE     bookings → projects → invoices → job cards
-004   flybyvisa            ◐ BUILD    AI visa prep · DS-160 · OCR · mock interviews
-005   ai-assistants        ● DEPLOYED bespoke AI workspaces & document pipelines
-────
-006   sleep                ░ IDLE     sends logs occasionally, mostly afk
-```
+<p align="center">
+  <img src="processes.svg" width="850"/>
+</p>
 
 ---
 
@@ -69,18 +53,9 @@ PID   PROCESS              STATE      NOTES
 
 ## `~/changelog` — release notes of a career
 
-```console
-[2026.03]  Synthron AI Technologies — Founder & Tech Strategist
-           AI-powered software, SaaS architecture, business automation
-[2020.11]  Yogi IT Solution — Founder & CEO
-           scaled 5+ yrs: web, mobile & AI products · led teams · MVPs for startups
-[2020.09]  Reloaded Hub — freelance design (yes, that's @RELOADEDHUB)
-[2019.10]  Online Sales Manager — Jay Swaminarayan Cycle Stores
-[2018.12]  Retail Salesperson — where the sales arc actually began
-─────────
-[edu]      B.Tech Computer Engg — Bhagwan Mahavir College, Surat (2020–23)
-           Diploma Computer Engg — Uka Tarsadia University (2017–20)
-```
+<p align="center">
+  <img src="changelog.svg" width="850"/>
+</p>
 
 ---
 
@@ -98,6 +73,7 @@ parth@github:~$ ping -c 1 parth
   <a href="https://www.linkedin.com/in/parth-maisuriya-80aa95167"><img src="https://img.shields.io/badge/LinkedIn-Parth%20Maisuriya-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://www.youtube.com/RELOADEDHUB"><img src="https://img.shields.io/badge/YouTube-RELOADEDHUB-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Discord-RH%7CNOBUSHI%234869-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+  <a href="https://github.com/ParthM11?tab=followers"><img src="https://img.shields.io/github/followers/ParthM11?label=Followers&style=for-the-badge&color=302b63&logoColor=white"/></a>
 </p>
 
 ---
